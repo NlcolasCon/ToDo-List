@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Todo List</title>
+        <link rel="stylesheet" href="11-2-todo-list.css">
+    </head>
+    <body>
+        <p class="title">Todo List</p>
+        <div class="tasks">
+            <input class="js-input" type="textbox" placeholder="Todo name" onkeydown="addTaskKeydown(event);">
+            <input class="js-date-input" type="date" onkeydown="addTaskKeydown(event);">
+            <button class="add-button" onclick="addTask();">Add</button>
+        </div>
+        <div class="js-tasks"></div>
+
+        <script src="11-2-todo-list.js"></script>
+    </body>
+</html>
